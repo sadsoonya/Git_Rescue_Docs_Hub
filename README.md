@@ -1,6 +1,6 @@
 <div align="center">
 
-![Git Rescue & Docs Hub Banner](./assets/banner.png)
+![Git Rescue & Docs Hub Banner](./assets/banner.jpg)
 
 # Git Rescue & Docs Hub
 
@@ -31,7 +31,7 @@
 Вместо поиска сухих ответов по форумам пользователь выбирает реальную аварию в репозитории (например, *«случайно закоммитил в `main`»*, *«удалил нужную ветку»*, *«нужно отменить `git push`»*), наглядно видит перестроение графа коммитов **«до и после»** и получает точную команду под имя своей ветки.
 
 <div align="center">
-  <img src="./assets/preview.png" alt="Интерфейс симулятора графа и песочницы Git" width="100%" />
+  <img src="./assets/preview.jpg" alt="Интерфейс симулятора графа и песочницы Git" width="100%" />
   <br />
   <sub><i>Интерактивная визуализация DAG-графа коммитов, состояния трех зон Git и встроенного терминала</i></sub>
 </div>
@@ -56,7 +56,7 @@
 Проект сознательно реализован на **чистом HTML5, CSS3 и Vanilla JavaScript (Zero Dependencies)** без сборщиков и внешних CDN. База знаний хранится в JS-модуле `js/data/docs.js`, что полностью исключает ошибки **CORS** при локальном запуске простым двойным кликом по `index.html` (`file://`), на флешке или на статическом хостинге.
 
 <div align="center">
-  <img src="./assets/architecture.png" alt="Модульная SPA архитектура Git Rescue Hub" width="88%" />
+  <img src="./assets/architecture.jpg" alt="Модульная SPA архитектура Git Rescue Hub" width="88%" />
 </div>
 
 ```mermaid
@@ -96,7 +96,7 @@ flowchart LR
 ### Вариант 1. Мгновенный запуск (без сервера и Node.js)
 
 ```bash
-git clone [https://gitverse.ru/YOUR_USERNAME/git-rescue-hub.git](https://gitverse.ru/YOUR_USERNAME/git-rescue-hub.git)
+git clone [https://gitverse.ru/wersiee/git-rescue-hub.git](https://gitverse.ru/wersiee/git-rescue-hub.git)
 cd git-rescue-hub
 ```
 
